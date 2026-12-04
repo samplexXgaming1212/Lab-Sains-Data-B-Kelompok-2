@@ -21,7 +21,7 @@ Dicek Abrar: 6 tautan dibuka 27 November 2026; semua bisa dibuka; kolom lisensi 
 Perintah: "Ambil data harian PIHPS Kota Semarang, pasar tradisional, 2021–2026. Hitung jumlah baris terisi dan jumlah minggu. Ambil 5 komoditas × 20 hari kerja terakhir sebagai sampel."
 Hasil   : 30.930 harga terisi (21 komoditas × 1.473 hari kerja, 4 Jan 2021 – 26 Nov 2026), 307 minggu. Sampel 100 baris. Statistik mingguan: cabai rawit merah berubah ≥ 10% dari minggu sebelumnya pada 151 minggu, cabai merah keriting 125, bawang merah 54, bawang putih 6, beras medium I 0.
 Dicek   : Isi CSV yang ditulis di repo dicocokkan dengan data di browser: 100 baris dan **jumlah harga 4.110.750 sama persis**. Satu hari kosong untuk minyak goreng. Data diambil lewat permintaan JSON yang dipakai halaman PIHPS sendiri, per tahun (tidak massal).
-Dicek manusia: ✏️ SAMUEL ISI DI SINI
+Dicek manusia: Samuel — 3 harga dicocokkan di situs PIHPS 4 Des 2026: ketiganya sama (3 Nov cabai merah keriting Rp68.750; 17 Nov bawang merah sedang Rp32.250; 26 Nov cabai rawit merah Rp61.250).
 
 ## 26 Nov 2026, Abrar — keputusan dan 4 pertanyaan (`01-riset/keputusan-dan-pertanyaan.md`)
 Perintah: "Ini keputusan dan empat pertanyaan analitik kami: [tempel]. Untuk tiap pertanyaan, jelaskan apakah jawabannya membantu keputusan itu. Tandai pertanyaan yang jawabannya tidak akan mengubah keputusan. Jangan menambah pertanyaan baru."
@@ -45,7 +45,7 @@ Dicek manusia: Samuel — 7 kolom kamus data dicocokkan dengan CSV. Nama kolom, 
 Perintah: "Baca seluruh isi folder skill ini, termasuk skripnya. Daftar setiap perintah yang mengakses internet, membaca kunci atau token, atau menghapus berkas. Kutip baris aslinya."
 Hasil   : 4 kandidat dari 4 repo GitHub (`anthropics/skills`, `duckdb/duckdb-skills`, `oaustegard/claude-skills`, `motherduckdb/agent-skills`). xlsx dipasang dan di-commit; duckdb dipasang di laptop saja; 2 ditolak.
 Dicek   : Nomor baris yang dikutip dicek ulang dengan `grep -n`. Uji xlsx dijalankan dua kali (tanpa/dengan skill); `recalc.py` menunjukkan 0 error, dan versi tanpa awalan `_xlfn.` menunjukkan 10 `#NAME?`. **Skill duckdb belum diuji** (DuckDB CLI tidak tersedia).
-Dicek manusia: ✏️ SAMUEL ISI DI SINI
+Dicek manusia: Samuel — file A berisi angka tanpa rumus, file B berisi rumus (AVERAGEIFS/MINIFS/MAXIFS) dengan hasil sama; file tanpa prefix tidak muncul #NAME?.
 
 ## 26 Nov 2026, Abrar — sambungan Google Sheets (`HARNESS.md`)
 Perintah: "Buat lembar Google Sheets berisi tabel sumber data, lalu baca kembali dan laporkan jumlah baris dan kolomnya."
